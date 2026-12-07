@@ -1,0 +1,21 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio / IDE
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Test results
+TestResults/
+
+# Native runtime dependencies fetched by scripts/fetch-libmpv.ps1
+libs/
+
+# Environment & secrets
+.env
+.env.*
+*.env
